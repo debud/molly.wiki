@@ -1,1 +1,1 @@
-Welcome to the molly wiki!
+Welcome to molly!
